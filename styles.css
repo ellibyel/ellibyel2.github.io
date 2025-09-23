@@ -1,0 +1,160 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Заголовки */
+  h1, h2, h3 {
+    text-align: center;
+    margin: 15px 0;
+    color: rgb(245, 107, 107);
+  }
+  
+  /* Параграфы */
+  p {
+    margin: 10px 20px;
+    line-height: 1.4;
+  }
+  
+  /* Ссылки */
+  a {
+    color: darkred;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  header, footer {
+    background: #b22222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+  
+  nav {
+    background: #f2dada;
+    text-align: center;
+    padding: 10px;
+  }
+  nav a {
+    margin: 0 10px;
+    color: #800000;
+  }
+  nav a:hover {
+    color: black;
+  }
+  
+  .sidebar {
+    float: left;
+    width: 30%;
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #ccc;
+  }
+  .main {
+    float: right;
+    width: 100%;
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #ccc;
+  }
+  footer {
+    clear: both;
+  }
+  
+
+  .tribute-img {
+    display: block;
+    max-width: 250px;
+    margin: 10px auto;
+    border-radius: 5px;
+  }
+  .tribute-content {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #ccc;
+  }
+  .btn {
+    display: block;
+    background: darkred;
+    color: white;
+    padding: 8px 12px;
+    margin: 20px auto;
+    border-radius: 4px;
+  }
+  .btn:hover {
+    background: #ff4c4c;
+  }
+  
+
+  #grades-heading {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+  
+  table {
+    width: 80%;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+    text-align: center;
+  }
+  th, td {
+    border: 1px solid black;
+    padding: 8px;
+  }
+  th {
+    background: #b22222;
+    color: white;
+  }
+  tr:nth-child(even) {
+    background: #f2dada;
+  }
+  .highlight-row {
+    background: #ffcccc;
+    font-weight: bold;
+  }
+  
+
+  .form-container {
+    width: 300px;
+    margin: 0 auto 30px auto;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+  }
+  input, select, textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  .btn-submit {
+    background: darkred;
+    color: white;
+    padding: 8px;
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+  }
+  .btn-submit:hover {
+    background: #ff4c4c;
+  }
+  img {
+    display: block;
+    margin: 0 auto;
+  }
